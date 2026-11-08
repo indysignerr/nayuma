@@ -2,7 +2,7 @@ import { SHOPIFY_AMOUNT_UNIT } from "@/lib/b2b";
 
 // Doit refléter les tarifs configurés dans Shopify (Paramètres > Expédition et livraison) :
 // c'est Shopify qui calcule les frais réels au paiement.
-export const FREE_SHIPPING_THRESHOLD = 100;
+export const FREE_SHIPPING_THRESHOLD = 200;
 export const STANDARD_SHIPPING_FEE = 7.99;
 
 function euros(amount: number): string {
